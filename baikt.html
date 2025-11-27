@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa Star Group</title>
+    <link rel="stylesheet" href="baikt.css">
+</head>
+<body>
+
+<header>
+    <div class="top-bar">
+        Chào mừng đến với Spa Star Group
+    </div>
+
+    <div class="nav-container">
+        <h2 style="color:#5a3608;">SPA STAR GROUP</h2>
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#intro">Giới thiệu</a>
+            <a href="#gift">Ưu đãi</a>
+            <a href="#pricing">Bảng giá</a>
+        </nav>
+    </div>
+</header>
+
+<section id="home" class="intro">
+    <h1>Trải nghiệm dịch vụ Spa chuyên nghiệp</h1>
+    <p>Thư giãn – Làm đẹp – Tự tin tỏa sáng</p>
+</section>
+
+<section id="intro" class="intro">
+    <h2>Giới thiệu</h2>
+    <p>Chúng tôi cung cấp dịch vụ chăm sóc da & trị liệu cao cấp.</p>
+</section>
+
+<section id="gift" class="special-gifts">
+    <h2>Ưu đãi đặc biệt</h2>
+
+    <div class="gift-grid">
+        <div class="gift-card">
+            <img src="https://picsum.photos/300/200" alt="">
+            <button>Đặt lịch</button>
+        </div>
+
+        <div class="gift-card">
+            <img src="https://picsum.photos/300/201" alt="">
+            <button>Đặt lịch</button>
+        </div>
+
+        <div class="gift-card">
+            <img src="https://picsum.photos/300/202" alt="">
+            <button>Đặt lịch</button>
+        </div>
+
+        <div class="gift-card">
+            <img src="https://picsum.photos/300/203" alt="">
+            <button>Đặt lịch</button>
+        </div>
+    </div>
+</section>
+
+<section id="pricing" class="pricing">
+    <h2>Bảng giá dịch vụ</h2>
+
+    <div class="price-grid">
+        <div class="price-card">
+            <img src="https://picsum.photos/300/210" alt="">
+            <div class="price">299.000đ</div>
+            <button>Đặt lịch</button>
+        </div>
+
+        <div class="price-card">
+            <img src="https://picsum.photos/300/211" alt="">
+            <div class="price">399.000đ</div>
+            <button>Đặt lịch</button>
+        </div>
+
+        <div class="price-card">
+            <img src="https://picsum.photos/300/212" alt="">
+            <div class="price">499.000đ</div>
+            <button>Đặt lịch</button>
+        </div>
+
+        <div class="price-card">
+            <img src="https://picsum.photos/300/213" alt="">
+            <div class="price">599.000đ</div>
+            <button>Đặt lịch</button>
+        </div>
+    </div>
+</section>
+<script src="script.js">function upDate(previewPic) {
+    console.log("Event OK:", previewPic.alt, previewPic.src);
+
+    document.getElementById("image").textContent = previewPic.alt;
+    document.getElementById("image").style.backgroundImage =
+        "url('" + previewPic.src + "')";
+}
+
+function unDo() {
+    document.getElementById("image").textContent =
+        "Di chuột qua hình ảnh bên dưới để hiển thị tại đây.";
+    document.getElementById("image").style.backgroundImage = "url('')";
+}
+</script>
+
+</body>
+</html>
+
